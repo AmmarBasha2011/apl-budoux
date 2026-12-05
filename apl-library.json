@@ -1,0 +1,20 @@
+{
+  "name": "budoux",
+  "package": "budoux",
+  "version": "1.0.0",
+  "title": "مكتبة budoux — مكتبة budoux للغة APL للغة APL",
+  "description": "مكتبة budoux للغة APL. كلمات عربية للغة APL تلف حزمة budoux.",
+  "entry": "budoux_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "budoux"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "budoux"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-budoux"
+}
