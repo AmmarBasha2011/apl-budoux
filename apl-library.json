@@ -3,7 +3,7 @@
  "package": "budoux",
  "version": "1.0.0",
  "title": "مكتبة budoux للغة APL",
- "description": "مكتبة budoux للغة APL. كلمات عربية للغة APL تلف حزمة budoux.",
+ "description": "تقسيم النصوص اليابانية والصينية والكورية إلى عبارات بأسماء عربية: تحديد حدود العبارات.",
  "entry": "budoux_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
